@@ -6,7 +6,9 @@ Aplikasi profil pribadi mahasiswa (single page app) yang dibuat dengan **Flutter
 
 | Mode Terang | Mode Gelap |
 |:-----------:|:----------:|
-| ![Mode Terang](docs/screenshots/light.png) | ![Mode Gelap](docs/screenshots/dark.png) |
+| ![Mode Terang](<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/95095c25-ab51-4666-a163-772219ce01a1" />
+) | ![Mode Gelap](<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/d1685774-77b9-497d-9c86-ca52867414ed" />
+) |
 
 > Letakkan screenshot di folder `docs/screenshots/` dengan nama `light.png` dan `dark.png`.
 
@@ -88,7 +90,7 @@ Untuk menjalankan di browser: `flutter run -d chrome`.
 
 ## Pembuat
 
-- Nama: *(isi nama lengkap)*
-- NIM: *(isi NIM)*
-- Kampus: *(isi nama kampus)*
+- Nama: *Tanri Vebriansyah*
+- NIM: *23552011384*
+- Kampus: *Universitas Teknologi Bandung*
 - GitHub: [@Tanrivebry](https://github.com/Tanrivebry)
