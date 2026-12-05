@@ -4,8 +4,9 @@ Aplikasi profil pribadi mahasiswa (single page app) yang dibuat dengan **Flutter
 
 ## Screenshot
 
-| Mode Terang | Mode Gelap |
-|<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/95095c25-ab51-4666-a163-772219ce01a1" />|<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/d1685774-77b9-497d-9c86-ca52867414ed" />|
+<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/8ad9e968-8104-499c-857f-e6f31f3dea0a" />
+
+<img width="557" height="648" alt="dark png" src="https://github.com/user-attachments/assets/a35e4985-bf3a-419e-9d03-0d5394e2f3f7" />
 
 
 ## Fitur
