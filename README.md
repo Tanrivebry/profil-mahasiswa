@@ -5,13 +5,8 @@ Aplikasi profil pribadi mahasiswa (single page app) yang dibuat dengan **Flutter
 ## Screenshot
 
 | Mode Terang | Mode Gelap |
-|:-----------:|:----------:|
-| ![Mode Terang](<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/95095c25-ab51-4666-a163-772219ce01a1" />
-) | 
-| ![Mode Gelap](<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/d1685774-77b9-497d-9c86-ca52867414ed" />
-) |
+|<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/95095c25-ab51-4666-a163-772219ce01a1" />|<img width="549" height="636" alt="light png" src="https://github.com/user-attachments/assets/d1685774-77b9-497d-9c86-ca52867414ed" />|
 
-> Letakkan screenshot di folder `docs/screenshots/` dengan nama `light.png` dan `dark.png`.
 
 ## Fitur
 
